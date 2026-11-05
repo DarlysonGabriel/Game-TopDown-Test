@@ -139,3 +139,5 @@ The current repository does not include a complete asset-credit document or a li
 <p align="center">
   <sub>Early prototype by <a href="https://github.com/DarlysonGabriel">DarlysonGabriel</a>.</sub>
 </p>
+
+<!-- temporary GitHub write test -->
