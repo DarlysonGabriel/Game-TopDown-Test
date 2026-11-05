@@ -27,4 +27,4 @@ func _process(delta: float) -> void:
 		position.x = _start_x
 		_direction = 1.0
 
-	flip_h = _direction < 0.0
+	flip_h = _direction > 0.0

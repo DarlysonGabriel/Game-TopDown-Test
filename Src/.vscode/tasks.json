@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Godot: Executar jogo",
+            "type": "shell",
+            "command": "/home/gabriel/Documentos/Lumix Studio/Godot_v4.7.1-stable_linux.x86_64",
+            "args": [
+                "--path",
+                "${workspaceFolder}"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Godot: Abrir editor",
+            "type": "shell",
+            "command": "/home/gabriel/Documentos/Lumix Studio/Godot_v4.7.1-stable_linux.x86_64",
+            "args": [
+                "--editor",
+                "--path",
+                "${workspaceFolder}"
+            ],
+            "problemMatcher": []
+        }
+    ]
+}

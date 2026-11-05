@@ -732,12 +732,9 @@ debug_color = Color(1, 0, 0, 0.41960785)
 
 [node name="CanvasGroup" type="CanvasGroup" parent="." unique_id=16157610]
 
-[node name="Galinha" type="AnimatedSprite2D" parent="CanvasGroup" unique_id=281289541 node_paths=PackedStringArray("playar", "state")]
-position = Vector2(128, 124)
+[node name="Galinha" type="AnimatedSprite2D" parent="CanvasGroup" unique_id=281289541]
+position = Vector2(118.5, 118)
 sprite_frames = SubResource("SpriteFrames_sdtv6")
-animation = &"D"
+animation = &"A"
 autoplay = "A"
-frame_progress = 0.6965804
 script = ExtResource("14_1rf11")
-playar = NodePath("../../PlayarAlys")
-state = NodePath(".")

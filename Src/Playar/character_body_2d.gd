@@ -4,6 +4,7 @@ extends CharacterBody2D
 
 @onready var animated_sprite: AnimatedSprite2D = $Sprite
 
+
 var last_direction := "s"
 
 func _physics_process(_delta):
